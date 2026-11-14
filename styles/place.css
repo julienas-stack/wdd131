@@ -1,0 +1,73 @@
+:root {
+    --red: #ce1126;
+    --black: #000000;
+    --green: #007a3d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--red);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+.hero img {
+    width: 100%;
+    display: block;
+}
+
+.data,
+.weather {
+    margin: 1rem;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.15);
+}
+
+.data h2,
+.weather h2 {
+    color: var(--green);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.data p,
+.weather p {
+    margin-bottom: .75rem;
+    font-size: 1.1rem;
+}
+
+.weather-icon {
+    width: 60px;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+footer {
+    background-color: var(--black);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer p {
+    margin: .5rem 0;
+}

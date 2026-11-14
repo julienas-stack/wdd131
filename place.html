@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Syria</title>
+
+    <meta name="description" content="Information about Syria">
+    <meta name="author" content="Julie Nader Nasser">
+
+    <link rel="stylesheet" href="styles/place.css">
+    <link rel="stylesheet" href="styles/place-large.css">
+
+    <script src="scripts/place.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Syria</h1>
+    </header>
+
+    <main>
+
+        <div class="hero">
+            <picture>
+                <source media="(min-width: 768px)"
+                    srcset="images/syria-large.webp">
+
+                <img
+                    src="images/syria-small.webp"
+                    alt="Historic architecture in Damascus, Syria">
+            </picture>
+        </div>
+
+        <section class="data">
+            <h2>Data</h2>
+
+            <p><strong>Country:</strong> Syria</p>
+            <p><strong>Capital:</strong> Damascus</p>
+            <p><strong>Population:</strong> 23 Million</p>
+            <p><strong>Official Language:</strong> Arabic</p>
+            <p><strong>Currency:</strong> Syrian Pound (SYP)</p>
+            <p><strong>Area:</strong> 185,180 km²</p>
+        </section>
+
+        <section class="weather">
+
+            <h2>Weather</h2>
+
+            <img
+                class="weather-icon"
+                src="images/weather.svg"
+                alt="Weather icon">
+
+            <p><strong>Temperature:</strong> 8°C</p>
+            <p><strong>Conditions:</strong> Partly Cloudy</p>
+            <p><strong>Wind Speed:</strong> 10 km/h</p>
+
+            <p>
+                <strong>Wind Chill:</strong>
+                <span id="windchill"></span>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentyear"></span> |
+            Julie Nader Nasser
+        </p>
+
+        <p>
+            Last Modified:
+            <span id="lastModified"></span>
+        </p>
+    </footer>
+
+</body>
+</html>
