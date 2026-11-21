@@ -1,0 +1,45 @@
+
+/* Large screen styles */
+@media screen and (min-width: 768px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 2rem;
+    }
+
+    .site-title {
+        margin-bottom: 0;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    nav li {
+        padding: 0;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
+
+@media screen and (min-width: 1100px) {
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
