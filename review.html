@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review Submitted">
+    <meta name="author" content="Julie Nader Nasser">
+    <title>Review Submitted</title>
+
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Thank You!</h1>
+</header>
+
+<main>
+
+    <h2>Your review has been submitted successfully.</h2>
+
+    <p>
+        Reviews Submitted:
+        <strong id="counter">0</strong>
+    </p>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="currentyear"></span> | Julie Nader Nasser | Germany</p>
+    <p id="lastModified"></p>
+</footer>
+
+<script>
+document.getElementById("currentyear").textContent =
+new Date().getFullYear();
+
+document.getElementById("lastModified").textContent =
+"Last Modified: " + document.lastModified;
+</script>
+
+</body>
+</html>
