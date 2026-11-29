@@ -1,131 +1,100 @@
 <!DOCTYPE html>
 <html lang="en-US">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Product Review Form">
+
+    <meta name="description"
+        content="Submit a product review by selecting a product, rating its quality, choosing useful features, and sharing feedback about your experience.">
+
     <meta name="author" content="Julie Nader Nasser">
+
     <title>Product Review Form</title>
 
     <link rel="stylesheet" href="styles/form.css">
     <script src="scripts/form.js" defer></script>
 </head>
+
 <body>
 
-<header>
-    <h1>Product Review Form</h1>
-</header>
+    <header>
+        <h1>Product Review Form</h1>
+    </header>
 
-<main>
-    <form method="get" action="review.html">
+    <main>
 
-        <div class="form-group">
-            <label for="productName">Product Name *</label>
-            <select id="productName" name="productName" required>
-                <option value="" disabled selected>Select a Product ...</option>
-            </select>
-        </div>
+        <form method="get" action="review.html">
 
-        <fieldset>
-            <legend>Overall Rating *</legend>
+            <div class="form-group">
+                <label for="productName">Product Name *</label>
 
-            <label>
-                <input type="radio" name="rating" value="1" required>
-                ☆
-            </label>
+                <select id="productName" name="productName" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </div>
 
-            <label>
-                <input type="radio" name="rating" value="2">
-                ☆☆
-            </label>
+            <fieldset>
+                <legend>Overall Rating *</legend>
 
-            <label>
-                <input type="radio" name="rating" value="3">
-                ☆☆☆
-            </label>
+                <label for="rating1">
+                    <input type="radio" id="rating1" name="rating" value="1" required>
+                    ☆
+                </label>
 
-            <label>
-                <input type="radio" name="rating" value="4">
-                ☆☆☆☆
-            </label>
+                <label for="rating2">
+                    <input type="radio" id="rating2" name="rating" value="2" required>
+                    ☆☆
+                </label>
 
-            <label>
-                <input type="radio" name="rating" value="5">
-                ☆☆☆☆☆
-            </label>
-        </fieldset>
+                <label for="rating3">
+                    <input type="radio" id="rating3" name="rating" value="3" required>
+                    ☆☆☆
+                </label>
 
-        <div class="form-group">
-            <label for="installDate">Date of Installation *</label>
-            <input
-                type="date"
-                id="installDate"
-                name="installDate"
-                required>
-        </div>
+                <label for="rating4">
+                    <input type="radio" id="rating4" name="rating" value="4" required>
+                    ☆☆☆☆
+                </label>
 
-        <fieldset>
-            <legend>Useful Features (Check all that apply)</legend>
+                <label for="rating5">
+                    <input type="radio" id="rating5" name="rating" value="5" required>
+                    ☆☆☆☆☆
+                </label>
 
-            <label>
-                <input type="checkbox" id="durability" name="features"
-                    value="Durability">
-                Durability
-            </label>
+            </fieldset>
 
-            <label>
-                <input type="checkbox" id="ease" name="features"
-                    value="Ease of Use">
-                Ease of Use
-            </label>
+            <div class="form-group">
+                <label for="installDate">Date of Installation *</label>
+                <input type="date" id="installDate" name="installDate" required>
+            </div>
 
-            <label>
-                <input type="checkbox" id="performance" name="features"
-                    value="Performance">
-                Performance
-            </label>
+            <fieldset>
+                <legend>Useful Features (Check all that apply)</legend>
 
-            <label>
-                <input type="checkbox" id="design" name="features"
-                    value="Design">
-                Design
-            </label>
-        </fieldset>
+                <label for="durability">
+                    <input type="checkbox" id="durability" name="features" value="Durability">
+                    Durability
+                </label>
 
-        <div class="form-group">
-            <label for="review">Written Review</label>
-            <textarea
-                id="review"
-                name="review"
-                rows="5"></textarea>
-        </div>
+                <label for="ease">
+                    <input type="checkbox" id="ease" name="features" value="Ease of Use">
+                    Ease of Use
+                </label>
 
-        <div class="form-group">
-            <label for="username">User Name</label>
-            <input
-                type="text"
-                id="username"
-                name="username">
-        </div>
+                <label for="performance">
+                    <input type="checkbox" id="performance" name="features" value="Performance">
+                    Performance
+                </label>
 
-        <input type="submit" value="Submit Review" class="submit-btn">
+                <label for="design">
+                    <input type="checkbox" id="design" name="features" value="Design">
+                    Design
+                </label>
 
-    </form>
-</main>
+            </fieldset>
 
-<footer>
-    <p>&copy; <span id="currentyear"></span> | Julie Nader Nasser | Germany</p>
-    <p id="lastModified"></p>
-</footer>
+            <div class="form-group">
+                <label for="review">Written Review</label>
 
-<script>
-document.getElementById("currentyear").textContent =
-new Date().getFullYear();
-
-document.getElementById("lastModified").textContent =
-"Last Modified: " + document.lastModified;
-</script>
-
-</body>
-</html>
-<!-- rebuild -->
+                <
