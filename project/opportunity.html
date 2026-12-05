@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Opportunity details, eligibility information, and official application links.">
+    <meta name="author" content="Julie Nasser">
+    <title>Opportunity Details | Opportunity Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/project.css">
+    <script src="../scripts/project.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="site-logo" href="index.html">Opportunity Hub<span>.</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="primary-navigation">☰</button>
+            <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="opportunities.html" aria-current="page">Explore</a>
+                <a href="references.html">Sources</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro detail-intro">
+            <div class="container">
+                <a class="back-link" href="opportunities.html">← Back to opportunities</a>
+                <p class="eyebrow" id="detail-meta">Opportunity details</p>
+                <h1 id="detail-title">Loading opportunity…</h1>
+                <p id="detail-summary"></p>
+            </div>
+        </section>
+
+        <section class="detail-section">
+            <div class="container detail-layout">
+                <article class="detail-main">
+                    <h2>About this opportunity</h2>
+                    <p id="detail-description"></p>
+
+                    <h2>Important information</h2>
+                    <dl class="detail-facts">
+                        <div>
+                            <dt>Location</dt>
+                            <dd id="detail-location"></dd>
+                        </div>
+                        <div>
+                            <dt>Opportunity type</dt>
+                            <dd id="detail-type"></dd>
+                        </div>
+                        <div>
+                            <dt>Deadline</dt>
+                            <dd id="detail-deadline"></dd>
+                        </div>
+                        <div>
+                            <dt>Funding</dt>
+                            <dd id="detail-funding"></dd>
+                        </div>
+                    </dl>
+
+                    <p class="detail-disclaimer">
+                        Opportunity Hub is a discovery resource. Confirm all details, eligibility,
+                        deadlines, and application requirements on the official website.
+                    </p>
+                    <a id="official-link" class="button" href="#" target="_blank" rel="noopener noreferrer">
+                        Visit official website
+                    </a>
+                </article>
+
+                <aside class="detail-side">
+                    <p class="eyebrow">Before applying</p>
+                    <h2>Check the details</h2>
+                    <p>Requirements and deadlines can change. Read the official information carefully before you apply.</p>
+                    <a class="text-link" href="references.html">See our sources ↗</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="site-logo" href="index.html">Opportunity Hub<span>.</span></a>
+                <p class="footer-tagline">A starting point for what comes next.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="opportunities.html">Explore</a>
+                <a href="references.html">Sources</a>
+            </nav>
+            <p class="copyright">© <span id="current-year"></span> Opportunity Hub</p>
+        </div>
+    </footer>
+</body>
+</html>

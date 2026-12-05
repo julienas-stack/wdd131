@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search opportunities by country, type, and keyword.">
+    <meta name="author" content="Julie Nasser">
+    <title>Explore Opportunities | Opportunity Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/project.css">
+    <script src="../scripts/project.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="site-logo" href="index.html">Opportunity Hub<span>.</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="primary-navigation">☰</button>
+            <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="opportunities.html" aria-current="page">Explore</a>
+                <a href="references.html">Sources</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="eyebrow">Explore the list</p>
+                <h1>Find an opportunity<br>that fits your next step.</h1>
+                <p>Search by keyword, country, or opportunity type. Always check the official page for current eligibility and deadlines.</p>
+            </div>
+        </section>
+
+        <section class="opportunity-search-section">
+            <div class="container">
+                <form id="filter-form" class="filter-form">
+                    <div class="filter-field filter-keyword">
+                        <label for="search-input">Search</label>
+                        <input id="search-input" name="search" type="search" placeholder="Try a subject or keyword">
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="country-filter">Country or region</label>
+                        <select id="country-filter" name="country">
+                            <option value="">All countries and regions</option>
+                            <option value="Germany">Germany</option>
+                            <option value="France">France</option>
+                            <option value="Netherlands">Netherlands</option>
+                            <option value="Europe">Europe</option>
+                            <option value="International">International</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="type-filter">Opportunity type</label>
+                        <select id="type-filter" name="type">
+                            <option value="">All types</option>
+                            <option value="Scholarship">Scholarship</option>
+                            <option value="Internship">Internship</option>
+                            <option value="Volunteering">Volunteering</option>
+                            <option value="Exchange">Exchange program</option>
+                            <option value="Fellowship">Fellowship</option>
+                            <option value="Directory">Opportunity directory</option>
+                        </select>
+                    </div>
+
+                    <button class="button" type="submit">Search</button>
+                    <button class="filter-reset" id="clear-filters" type="button">Clear filters</button>
+                </form>
+
+                <div class="results-heading">
+                    <p id="results-count" aria-live="polite">Loading opportunities…</p>
+                </div>
+
+                <div id="opportunity-list" class="opportunity-list">
+                    <p>Loading opportunities…</p>
+                </div>
+
+                <p id="no-results" class="no-results" hidden>No opportunities match those filters. Try changing your search.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <a class="site-logo" href="index.html">Opportunity Hub<span>.</span></a>
+                <p class="footer-tagline">A starting point for what comes next.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="opportunities.html">Explore</a>
+                <a href="references.html">Sources</a>
+            </nav>
+            <p class="copyright">© <span id="current-year"></span> Opportunity Hub</p>
+        </div>
+    </footer>
+</body>
+</html>
